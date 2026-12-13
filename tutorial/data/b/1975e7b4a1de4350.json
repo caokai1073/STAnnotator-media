@@ -1,1 +1,0 @@
-{"running": [{"job": "project:ileum_colon", "kind": "embed", "stage": "Harmony: removing slice-to-slice differences from the PCA", "progress": 0.15, "elapsed_s": 0.7, "estimate_s": null, "session": null, "project": "ileum_colon"}]}
